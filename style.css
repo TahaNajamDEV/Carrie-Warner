@@ -228,7 +228,7 @@ section.our-client.container-fluid {
     color: #fff;
     min-height: 50px;
     margin-top: 30px;
-    background-image: url(all\ images/btn-arrow.png);
+    background-image: url(btn-arrow.png);
     background-repeat: no-repeat;
     background-position: center right 20px;
     padding: 15px 54px 15px 24px;
@@ -244,7 +244,7 @@ section.our-client.container-fluid {
     padding-bottom: 5%;
     padding-top: 3%;
     padding-bottom: 5%;
-    background-image: url(all\ images/bg-testi.png);
+    background-image: url(bg-testi.png);
     background-repeat: no-repeat;
     background-position: bottom right;
 }
@@ -524,7 +524,7 @@ section.our-client.container-fluid {
 }
 
 .blog-post {
-    background-image: url(all\ images/blog-bg.png);
+    background-image: url(blog-bg.png);
     color: #fff;
     padding: 30px;
 }
@@ -595,7 +595,7 @@ section.our-client.container-fluid {
 
 /*****Prefooter-row*******/
 .container-fluid.prefooter {
-    background-image: url(all\ images/prefooter-row.jpg);
+    background-image: url(prefooter-row.jpg);
     background-size: cover;
     padding: 10% 15px;
 
@@ -641,7 +641,7 @@ section.our-client.container-fluid {
 }
 
 .container-fluid.footer {
-    background-image: url(all\ images/Footer.jpg);
+    background-image: url(Footer.jpg);
     background-size: cover;
     padding: 5% 15px;
     padding-bottom: 0px;
