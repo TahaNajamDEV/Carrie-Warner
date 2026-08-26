@@ -97,6 +97,8 @@ section.our-services.container-fluid {
     padding-bottom: 5%;
 }
 
+.our-services .content img {filter: brightness(0.5);}
+
 .our-services .row {
     align-items: center;
 }
