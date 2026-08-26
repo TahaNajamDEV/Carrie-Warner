@@ -1,5 +1,5 @@
 section.hero.container-fluid {
-    background-image: url(all\ images/hero-banner.jpg);
+    background-image: url(hero-banner.jpg);
     padding-bottom: 5%;
     background-size: cover;
     height: 100%;
@@ -56,7 +56,7 @@ nav.navbar.navbar-expand-lg.navbar-dark.fixed-top {
 }
 
 .who-we-are.container-fluid {
-    background-image: url(all\ images/warner-bg.jpg);
+    background-image: url(warner-bg.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
